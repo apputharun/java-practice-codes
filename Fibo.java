@@ -7,6 +7,8 @@ public class Fibo{
         int a = 0;
         int b = 1;
         int count = 2;
+
+        // new line of code
         
         while(count <= n){
             int temp = b;
